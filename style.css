@@ -1,15 +1,15 @@
 body {
     font-family: 'Segoe UI', Arial, sans-serif;
-    padding: 10px;
+    padding: 20px;
     background: #f4f1ea;
-  }
+}
 
-  .container {
+.container {
     max-width: 1200px;
     margin: auto;
-  }
+}
 
-  .report-title {
+.report-title {
     text-align: center;
     background: #d9a679;
     color: black;
@@ -18,9 +18,9 @@ body {
     border-radius: 6px;
     margin-bottom: 20px;
     letter-spacing: 1px;
-  }
+}
 
-  .header-box {
+.header-box {
     background: #fbe5d6;
     padding: 15px;
     border-radius: 8px;
@@ -28,7 +28,7 @@ body {
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 10px;
     margin-bottom: 15px;
-  }
+}
 
   input, button {
     padding: 8px;
